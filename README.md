@@ -42,27 +42,27 @@ python-practice/
 
 | 檔案路徑 | 說明 |
 | :--- | :--- |
-| `colab/chatgpt/20分幹完.ipynb` | 20分幹完練習 |
-| `colab/chatgpt/20秒幹完.ipynb` | 20秒幹完練習 |
-| `colab/chatgpt/replace.ipynb` | replace練習 |
-| `colab/chatgpt/sw.ipynb` | sw練習 |
-| `colab/chatgpt/中位數.ipynb` | 中位數練習 |
-| `colab/chatgpt/中位數絕對值split.ipynb` | 中位數絕對值split練習 |
-| `colab/chatgpt/兩個for搞定日期.ipynb` | 兩個for搞定日期練習 |
-| `colab/chatgpt/兩數之間完全平方數.ipynb` | 兩數之間完全平方數練習 |
-| `colab/chatgpt/印出相同字母.ipynb` | 印出相同字母練習 |
-| `colab/chatgpt/字典判斷字母.ipynb` | 字典判斷字母練習 |
-| `colab/chatgpt/小就交換.ipynb` | 小就交換練習 |
-| `colab/chatgpt/整除11.ipynb` | 整除11練習 |
-| `colab/chatgpt/數字加總.ipynb` | 數字加總練習 |
-| `colab/chatgpt/樹出現比例.ipynb` | 樹出現比例練習 |
-| `colab/chatgpt/燒腦字串反轉兩次.ipynb` | 燒腦字串反轉兩次練習 |
-| `colab/chatgpt/相加之和差.ipynb` | 相加之和差練習 |
-| `colab/chatgpt/計算國家.ipynb` | 計算國家練習 |
-| `colab/chatgpt/質數.ipynb` | 質數練習 |
-| `colab/chatgpt/鍵盤往右兩格.ipynb` | 鍵盤往右兩格練習 |
-| `colab/chatgpt/麻煩位數進位.ipynb` | 麻煩位數進位練習 |
-| `colab/untitled/empty_notebook.ipynb` | 空白 |
-| `colab/untitled/quote_replace.ipynb` | 引號替換處理 |
-| `colab/untitled/web_text_scraper.ipynb` | 網頁文字爬蟲練習 |
+| 20分幹完 | Python 練習筆記本 |
+| 20秒幹完 | Python 練習筆記本 |
+| replace | 字串替換相關練習筆記本 |
+| sw | Python 練習筆記本 |
+| 中位數 | 中位數計算相關練習筆記本 |
+| 中位數絕對值split | 中位數、絕對值與字串切分練習筆記本 |
+| 兩個for搞定日期 | 雙層 for 迴圈處理日期邏輯練習筆記本 |
+| 兩數之間完全平方數 | 計算兩數範圍內完全平方數練習筆記本 |
+| 印出相同字母 | 找出並印出相同字母練習筆記本 |
+| 字典判斷字母 | 使用字典型態判斷字母練習筆記本 |
+| 小就交換 | 數值比較與交換邏輯練習筆記本 |
+| 整除11 | 11 的倍數/整除判斷練習筆記本 |
+| 數字加總 | 數字加總計算練習筆記本 |
+| 樹出現比例 | 樹木/樹狀結構出現比例計算練習筆記本 |
+| 燒腦字串反轉兩次 | 字串進行兩次反轉處理練習筆記本 |
+| 相加之和差 | 數值相加與和差計算練習筆記本 |
+| 計算國家 | 國家資料計算/統計練習筆記本 |
+| 質數 | 質數判斷與計算練習筆記本 |
+| 鍵盤往右兩格 | 鍵盤字元位移/解碼練習筆記本 |
+| 麻煩位數進位 | 多位數進位邏輯處理練習筆記本 |
+| empty_notebook | 空白筆記本 |
+| quote_replace | 引號替換處理筆記本 |
+| web_text_scraper | 網頁文字爬蟲練習筆記本 |
 | `coursework-c/main.c` | 8051 微處理機期末題：電子鐘（含 Timer 0 自動跳秒、Timer 1 外部計數啟動、INT0 暫停/跑馬燈、INT1 歸零） |
