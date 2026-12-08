@@ -1,8 +1,8 @@
-# python-practice
+# CPE-python-practice
 
 ## 簡介
 
-本儲存庫（Private）為 Python 程式語言練習與課堂作業之合集，內容包含 Google Colab 筆記本（包含基礎語法練習、解題邏輯與文字處理等）以及 8051 微處理機相關 C 語言期末專題程式碼。
+本儲存庫（Private）為 Python CPE證照練習與課堂作業之合集，內容包含 Google Colab 筆記本（包含基礎語法練習、解題邏輯與文字處理等）以及 8051 微處理機相關 C 語言期末專題程式碼。
 
 ## 目錄結構
 
