@@ -1,0 +1,21 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# C 語言與編譯編譯產出
+*.o
+*.obj
+*.OBJ
+*.hex
+*.lst
+
+# Keil 專案產生檔
+*.uvopt
+*.uvproj.bak
+Objects/
+Listings/
+
+# 環境變數與設定檔
+.env
